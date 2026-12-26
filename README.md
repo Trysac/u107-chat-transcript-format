@@ -30,6 +30,15 @@ try {
 }
 ```
 
+## Command line
+
+Run it from a clone of this repository:
+
+```sh
+npm ci && npm run build
+node dist/bin.js --from openai --to gemini transcript.json
+```
+
 ## Public API
 
 - `parse(format, input, opts?)`: Parses provider-specific input into a normalized `Transcript` object.
