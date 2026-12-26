@@ -1,6 +1,6 @@
 # @trysac/chat-transcript-format
 
-![CI](https://github.com/trysac/chat-transcript-format/workflows/ci/badge.svg)
+[![CI](https://github.com/Trysac/u107-chat-transcript-format/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u107-chat-transcript-format/actions/workflows/ci.yml)
 
 Moving a conversation between providers means rewriting roles, system prompts and content parts by hand, and silent mistakes such as dropped images or merged turns change model behaviour. This library provides a neutral, dependency-free, and strict converter between OpenAI, Anthropic, and Gemini chat transcript formats.
 
